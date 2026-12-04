@@ -21,6 +21,15 @@
   release" and settle it in a server world on 9.2.hh.4, or accept a pass in
   14.369.
 
+- **Migrate to hh-rules v0.34.0**, the next work started: move each
+  diary-decision citation in `CLAUDE.md` (7) and
+  `.claude/rules/hh-coc7-group-check-checks.md` (1) out of its sentence into one
+  block-level HTML comment after its bullet or paragraph, at the left margin
+  with a blank line before and after, each citation in the form it had, changing
+  no other word. Checked by `.hh/shared/hh-drift` and
+  `.hh/shared/hh-drift --carried` passing and each file's citation count the
+  same before and after.
+
 - **Review the existing docs.** Read `CLAUDE.md`, `README.md`, `CONTRIBUTING.md`
   and `LICENSING.md` as a set against the `principles` rule: lines wrong or
   stale against the code, the plan or the diary; lines restating the code;
